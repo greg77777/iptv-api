@@ -1,0 +1,2 @@
+# EPG 订阅源 —— epg.pw（国际可达，699 频道 / 3.7 万节目）
+https://epg.pw/xmltv/epg_CN.xml.gz

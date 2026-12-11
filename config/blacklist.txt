@@ -1,0 +1,6 @@
+# 这是接口黑名单列表，符合关键字的接口将被拦截，一个关键字一行
+# This is the interface blacklist list, the interface matching the keyword will be blocked, one keyword line
+/audio/
+bxtv.3a.ink
+# CCTV5+ 流被上游误标为 CCTV5（URL 含 cctv5p 的一律不进 CCTV-5）
+173.208.234.146/live/cctv5p

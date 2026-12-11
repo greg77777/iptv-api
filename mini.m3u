@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1,CCTV-1
+http://204.12.221.218:8181/3m1080p/cctv1.m3u8
+#EXTINF:-1,CCTV-2
+http://173.208.212.130:8181/1080p/cctv2.m3u8
+#EXTINF:-1,CCTV-3
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
